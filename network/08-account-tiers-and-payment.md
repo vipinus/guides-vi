@@ -89,11 +89,10 @@ Các gói dùng chung một thang giảm giá: giảm 5% → giảm 10% → gi�
 - Điểm cũng gia hạn được theo tháng (tính 30 ngày) hoặc theo năm (tính 365 ngày), nhưng dùng điểm thì không được giảm giá.
 - Hợp với ai: người mỗi tháng chỉ dùng chừng mười ngày, hoặc chỉ cần vài ngày trước khi quay về Trung Quốc. Nếu ngày nào cũng dùng thì đăng ký theo tháng lợi hơn; với gói Cơ bản, dùng quá 14 ngày một tháng thì nên đăng ký theo tháng.
 
-## Dùng thử miễn phí, thưởng mời bạn, thời gian tặng khi mua router
+## Dùng thử miễn phí và thưởng mời bạn
 
 - Dùng thử: đăng ký xong thì nhận trên trang chủ, không cần thẻ tín dụng; mã dùng thử được gửi vào email, nhập mã 6 chữ số để kích hoạt; mỗi tài khoản một lần, 30 phút, trong thời gian dùng thử không dùng được router.
 - Mời bạn: sau khi bạn bè đăng ký qua link giới thiệu của bạn và hoàn tất lần thanh toán đầu tiên, bạn và bạn bè mỗi người nhận 15 điểm cộng thẳng vào số dư điểm, như nhau ở mọi gói và không giới hạn số người. Gói Cơ bản dùng 1 điểm mỗi ngày nên 15 điểm khoảng 15 ngày, có thể dùng để gia hạn theo ngày.
-- Thời hạn đi kèm khi mua router (các mẫu tặng 2 năm) được quy đổi tỷ lệ nghịch với hệ số giá, nên ở gói nào giá trị cũng như nhau: Cơ bản 2 năm, Tiêu chuẩn 12 tháng, Chuyên nghiệp 6 tháng, Cao cấp 3 tháng, Doanh nghiệp 1 tháng, Tối thượng không tặng thêm.
 
 ## Sau khi hết hạn
 
