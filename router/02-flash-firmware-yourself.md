@@ -9,7 +9,7 @@ Bài này dành cho người đã có sẵn router thuộc danh sách được h
 ## Trước khi bắt đầu
 
 - **Kiểm tra dòng router của bạn có được hỗ trợ không.** Đăng nhập, mở mục **Router** và tìm dòng của bạn theo hãng. Phiên bản phần cứng sau tên dòng (v1, v2, v.v.) cũng phải khớp.
-- **Tài khoản phải đang còn hạn.** Cả sáu gói trả phí đều dùng được router (bản dùng thử miễn phí thì không).
+- **Tài khoản phải đang còn hạn.** Cả bốn gói trả phí đều dùng được router (bản dùng thử miễn phí thì không).
 - **Chuẩn bị sẵn một sợi dây mạng.** Cổng WAN của router nối vào modem hoặc router phía trên. Trong lúc cài, tốt nhất cũng nối máy tính với router bằng dây; ổn định hơn Wi-Fi.
 - **Giữ lại một bản firmware gốc.** Tải firmware gốc cho dòng router của bạn từ trang của hãng, phòng khi muốn quay lại.
 
@@ -84,7 +84,7 @@ Muốn chắc là đã kết nối, hãy dùng một thiết bị đang bắt ro
 
 ## Thay router cũ bằng router mới
 
-Tùy gói, một tài khoản liên kết được từ 1 đến 6 router (Cơ bản 1, mỗi gói trên thêm 1). Chưa đủ số thì router mới **tự kết nối** và tự liên kết, không cần hủy liên kết. Đã đủ số mà muốn thay router mới:
+Tùy gói, một tài khoản liên kết được từ 1 đến 4 router (Cá nhân 1, mỗi gói trên thêm 1). Chưa đủ số thì router mới **tự kết nối** và tự liên kết, không cần hủy liên kết. Đã đủ số mà muốn thay router mới:
 
 1. Đăng nhập, mở mục **Router**; dưới tiêu đề "Build Firmware" là danh sách router đã liên kết (ghi "x / y router"), mỗi router một dòng với model và đuôi địa chỉ MAC.
 2. Ở cuối dòng của router không dùng nữa, bấm **Hủy liên kết**. Router cũ hỏng hay không có ở đó thì vẫn làm được.
@@ -124,11 +124,11 @@ Dòng router không có trong danh sách, phiên bản phần cứng không kh�
 
 **Có quay lại firmware gốc được không?** Được. Dùng chế độ khôi phục trong phần "Nếu cài bị lỗi" để tải firmware gốc lên.
 
-**Một tài khoản dùng được hai router không?** Từ gói Tiêu chuẩn trở lên thì được (gói Cơ bản chỉ liên kết 1 router): trong mục Router, build firmware theo model của router thứ hai rồi cài vào; lần đầu kết nối nó tự liên kết.
+**Một tài khoản dùng được hai router không?** Từ gói Gia đình trở lên thì được (gói Cá nhân chỉ liên kết 1 router): trong mục Router, build firmware theo model của router thứ hai rồi cài vào; lần đầu kết nối nó tự liên kết.
 
 **Đổi tài khoản có phải build lại không?** Không. Đăng xuất trên trang quản trị rồi đăng nhập bằng tài khoản mới.
 
 **Sau này cập nhật có phải cài lại không?** Các bản cập nhật thường xuyên router tự nhận; bạn không phải làm gì. Chỉ khi lên phiên bản lớn mới cần build mới và cài file sysupgrade một lần, và website sẽ thông báo khi tới lúc đó.
 
 ---
-Biên soạn bởi nhóm [LeoTun](https://www.leotun.com/vi?utm_source=github&utm_content=router-02) · Có thắc mắc? Xem [trang liên hệ](https://www.leotun.com/vi/contact?utm_source=github&utm_content=router-02) (nhóm chat, email và hỗ trợ đều có ở đó) · Đăng ký để dùng thử miễn phí 30 phút; mời một người bạn trả phí thì mỗi người nhận 15 điểm (khoảng 15 ngày gói Cơ bản), hiệu lực lâu dài
+Biên soạn bởi nhóm [LeoTun](https://www.leotun.com/vi?utm_source=github&utm_content=router-02) · Có thắc mắc? Xem [trang liên hệ](https://www.leotun.com/vi/contact?utm_source=github&utm_content=router-02) (nhóm chat, email và hỗ trợ đều có ở đó) · Đăng ký để dùng thử miễn phí 30 phút; mời một người bạn trả phí thì mỗi người nhận 15 điểm (khoảng 15 ngày gói Cá nhân), hiệu lực lâu dài

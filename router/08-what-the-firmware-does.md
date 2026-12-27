@@ -39,11 +39,11 @@ Chỉ khi nâng cấp phiên bản lớn của cả firmware mới phải cài f
 
 ## Câu hỏi thường gặp
 
-**Gói Cơ bản có dùng router được không?** Được. Cả sáu gói trả phí đều hỗ trợ router, không giới hạn tốc độ, không cần đổi gói; gói Cơ bản liên kết được 1 router, muốn nhiều hơn thì nâng gói.
+**Gói Cá nhân có dùng router được không?** Được. Cả bốn gói trả phí đều hỗ trợ router, không giới hạn tốc độ, không cần đổi gói; gói Cá nhân liên kết được 1 router, muốn nhiều hơn thì nâng gói.
 
 **Router chiếm mấy suất thiết bị?** Một; các thiết bị phía sau nó không tính.
 
 **Firmware có cửa hậu không?** Nó được biên dịch từ OpenWrt, chỉ thêm thành phần kết nối VPN và quy tắc chia luồng; VPN chỉ ghi lại thời lượng kết nối và tổng lưu lượng để tính phí.
 
 ---
-Biên soạn bởi nhóm [LeoTun](https://www.leotun.com/vi?utm_source=github&utm_content=router-08) · Có thắc mắc? Xem [trang liên hệ](https://www.leotun.com/vi/contact?utm_source=github&utm_content=router-08) (nhóm chat, email và hỗ trợ đều có ở đó) · Đăng ký để dùng thử miễn phí 30 phút; mời một người bạn trả phí thì mỗi người nhận 15 điểm (khoảng 15 ngày gói Cơ bản), hiệu lực lâu dài
+Biên soạn bởi nhóm [LeoTun](https://www.leotun.com/vi?utm_source=github&utm_content=router-08) · Có thắc mắc? Xem [trang liên hệ](https://www.leotun.com/vi/contact?utm_source=github&utm_content=router-08) (nhóm chat, email và hỗ trợ đều có ở đó) · Đăng ký để dùng thử miễn phí 30 phút; mời một người bạn trả phí thì mỗi người nhận 15 điểm (khoảng 15 ngày gói Cá nhân), hiệu lực lâu dài
