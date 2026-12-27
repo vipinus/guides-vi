@@ -2,7 +2,7 @@
 
 > Bản trên website (đầy đủ hơn): https://www.leotun.com/vi/guides/router?utm_source=github&utm_content=router-07
 
-Router giải quyết chuyện "thiết bị quá nhiều, có cái lại không cài được ứng dụng": VPN được thiết lập một lần trên router, rồi TV, máy chơi game, loa thông minh và điện thoại của ông bà đều tự động đi qua đó, không phải cài gì. Bạn chỉ cần một router cài được firmware và mười phút để cài. **Cả sáu gói trả phí đều dùng được router, mỗi gói liên kết được từ 1 đến 6 router.**
+Router giải quyết chuyện "thiết bị quá nhiều, có cái lại không cài được ứng dụng": VPN được thiết lập một lần trên router, rồi TV, máy chơi game, loa thông minh và điện thoại của ông bà đều tự động đi qua đó, không phải cài gì. Bạn chỉ cần một router cài được firmware và mười phút để cài. **Cả bốn gói trả phí đều dùng được router, mỗi gói liên kết được từ 1 đến 4 router.**
 
 ## Khi nào nên dùng, khi nào không
 
@@ -61,11 +61,11 @@ Khi nào không chọn nó: cần máy mang theo có hai cổng dây thì GL-AXT
 
 ## Câu hỏi thường gặp
 
-**Router có tính là một thiết bị không?** Mỗi router chiếm một suất của tài khoản (theo gói: Cơ bản 2, Tiêu chuẩn 4, Chuyên nghiệp 8, Cao cấp 16, Doanh nghiệp 32, Tối thượng 64 thiết bị trực tuyến cùng lúc), các thiết bị phía sau nó không tính riêng.
+**Router có tính là một thiết bị không?** Mỗi router chiếm một suất của tài khoản (theo gói: Cá nhân 2, Gia đình 4, Doanh nghiệp 8, Tối thượng 16 thiết bị trực tuyến cùng lúc), các thiết bị phía sau nó không tính riêng.
 
 **Ở nước ngoài dùng nó để xem video Trung Quốc được không?** Được, chọn khu vực Trung Quốc cho đường truyền. Router đưa cả mạng trong nhà vào VPN, IPv6 và DNS của các thiết bị không lọt ra ngoài được, nên ít gặp thông báo "giới hạn bản quyền" hơn so với điện thoại tự kết nối. Xem [06](06-unlock-chinese-video-with-router.md).
 
 **Firmware có cửa hậu không?** Nó được biên dịch từ OpenWrt, chỉ thêm thành phần kết nối VPN và quy tắc chia luồng; VPN chỉ ghi lại thời lượng kết nối và tổng lưu lượng để tính phí, không ghi lại bạn truy cập gì.
 
 ---
-Biên soạn bởi nhóm [LeoTun](https://www.leotun.com/vi?utm_source=github&utm_content=router-07) · Có thắc mắc? Xem [trang liên hệ](https://www.leotun.com/vi/contact?utm_source=github&utm_content=router-07) (nhóm chat, email và hỗ trợ đều có ở đó) · Đăng ký để dùng thử miễn phí 30 phút; mời một người bạn trả phí thì mỗi người nhận 15 điểm (khoảng 15 ngày gói Cơ bản), ưu đãi áp dụng lâu dài
+Biên soạn bởi nhóm [LeoTun](https://www.leotun.com/vi?utm_source=github&utm_content=router-07) · Có thắc mắc? Xem [trang liên hệ](https://www.leotun.com/vi/contact?utm_source=github&utm_content=router-07) (nhóm chat, email và hỗ trợ đều có ở đó) · Đăng ký để dùng thử miễn phí 30 phút; mời một người bạn trả phí thì mỗi người nhận 15 điểm (khoảng 15 ngày gói Cá nhân), ưu đãi áp dụng lâu dài

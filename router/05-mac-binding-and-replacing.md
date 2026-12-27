@@ -6,7 +6,7 @@ Quyền dùng router được ràng buộc với tài khoản theo địa chỉ 
 
 ## Quy tắc
 
-- Số router một tài khoản ràng buộc được tùy gói: Cơ bản 1, Tiêu chuẩn 2, Chuyên nghiệp 3, Cao cấp 4, Doanh nghiệp 5, Tối thượng 6. Chưa đủ số thì router mới tự ràng buộc ngay lần đầu kết nối.
+- Số router một tài khoản ràng buộc được tùy gói: Cá nhân 1, Gia đình 2, Doanh nghiệp 3, Tối thượng 4. Chưa đủ số thì router mới tự ràng buộc ngay lần đầu kết nối.
 - Chiều ngược lại thì không giới hạn: cùng một router có thể lần lượt dùng nhiều tài khoản (mỗi người trong nhà đăng nhập tài khoản riêng).
 - Điện thoại, máy tính và các thiết bị khách khác không bị giới hạn này; chúng được tính theo số thiết bị trực tuyến cùng lúc.
 
@@ -22,4 +22,4 @@ Router cũ bị hỏng hoặc không có ở bên cạnh thì cứ hủy liên k
 "Xung đột ràng buộc" thường là do đã ràng buộc đủ số router: hủy liên kết một router không dùng trong mục "Router", hoặc nâng gói.
 
 ---
-Biên soạn bởi nhóm [LeoTun](https://www.leotun.com/vi?utm_source=github&utm_content=router-05) · Có thắc mắc? Xem [trang liên hệ](https://www.leotun.com/vi/contact?utm_source=github&utm_content=router-05) (nhóm chat, email và hỗ trợ đều có ở đó) · Đăng ký để dùng thử miễn phí 30 phút; mời một người bạn trả phí thì mỗi người nhận 15 điểm (khoảng 15 ngày gói Cơ bản), ưu đãi áp dụng lâu dài
+Biên soạn bởi nhóm [LeoTun](https://www.leotun.com/vi?utm_source=github&utm_content=router-05) · Có thắc mắc? Xem [trang liên hệ](https://www.leotun.com/vi/contact?utm_source=github&utm_content=router-05) (nhóm chat, email và hỗ trợ đều có ở đó) · Đăng ký để dùng thử miễn phí 30 phút; mời một người bạn trả phí thì mỗi người nhận 15 điểm (khoảng 15 ngày gói Cá nhân), ưu đãi áp dụng lâu dài
